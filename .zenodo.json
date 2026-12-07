@@ -1,0 +1,10 @@
+{
+  "title": "EU tech jobs: open data from employers' own job boards",
+  "description": "<p>Monthly counts of open tech and digital roles in the EU-27, Norway, Iceland, Liechtenstein and Switzerland (not the UK), read from the public Greenhouse, Lever and Ashby job boards of 1,600+ employers. Includes English-language roles per country and role family, employers whose own postings state visa sponsorship, and roles remote within the EU versus roles that only say \"Europe\". Counts and employer names only: no job titles, descriptions, posting links or personal data. Built by FirstSeen (https://firstseen.eu). Method: METHODOLOGY.md in the repository.</p>",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [{ "name": "Crissidea OÜ" }],
+  "keywords": ["labour market", "job postings", "tech jobs", "European Union", "visa sponsorship", "remote work", "English-speaking jobs", "open data"],
+  "related_identifiers": [{ "identifier": "https://firstseen.eu", "relation": "isDocumentedBy", "scheme": "url" }]
+}
