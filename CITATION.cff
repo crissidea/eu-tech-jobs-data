@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "EU tech jobs: open data from employers' own job boards"
+authors:
+  - name: "FirstSeen (crissidea OÜ)"
+    website: "https://firstseen.eu"
+license: CC-BY-4.0
+repository-code: "https://github.com/crissidea/eu-tech-jobs-data"
+url: "https://firstseen.eu"
+version: "2026-12"
+date-released: "2026-12-07"
+keywords:
+  - jobs
+  - labour market
+  - tech jobs
+  - europe
+  - visa sponsorship
