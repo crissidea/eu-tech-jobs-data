@@ -8,6 +8,7 @@ authors:
 license: CC-BY-4.0
 repository-code: "https://github.com/crissidea/eu-tech-jobs-data"
 url: "https://firstseen.eu"
+doi: "10.5281/zenodo.25072565"
 version: "2026-12"
 date-released: "2026-12-07"
 keywords:

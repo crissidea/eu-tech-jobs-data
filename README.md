@@ -6,6 +6,8 @@ which lists those roles with the date each was first seen.
 
 Latest snapshot: 2026-12 (data as of the crawl of 7 December 2026, 11:24 UTC).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25072565.svg)](https://doi.org/10.5281/zenodo.25072565)
+
 ## What is in it
 
 | File | What it counts |
@@ -44,6 +46,6 @@ Full method: [METHODOLOGY.md](METHODOLOGY.md).
 
 ## Use it
 
-[CC BY 4.0](LICENSE). Credit "FirstSeen (firstseen.eu)" with a link. Questions or corrections: hello@crissidea.com.
+[CC BY 4.0](LICENSE). Credit "FirstSeen (firstseen.eu)" with a link. To cite the dataset, use its DOI: [10.5281/zenodo.25072565](https://doi.org/10.5281/zenodo.25072565) (all versions; archived on Zenodo). Questions or corrections: hello@crissidea.com.
 
 The dataset holds counts and employer names only: no job titles, descriptions, posting links or personal data.
